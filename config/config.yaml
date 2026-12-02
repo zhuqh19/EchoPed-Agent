@@ -1,0 +1,11 @@
+# EchoPedAgent inference configuration
+
+trainer:
+  model:
+    _target_: sam3.model_builder.build_sam3_image_model
+    bpe_path: sam3_code/assets/bpe_simple_vocab_16e6.txt.gz
+    device: cuda
+    eval_mode: false
+    enable_segmentation: true
+    checkpoint_path: null
+    load_from_HF: false

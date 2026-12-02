@@ -1,0 +1,2296 @@
+[
+  {
+    "query": "小孩子的正常LVEF范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能不能从这个超声视频中提取左心室的分割图？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要一份详细的LVEF评估和诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的心脏射血分数正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以把这个视频里的左心室分割出来吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我计算这个患者的LVEF并生成报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "孩子的左心室功能怎么评估？",
+    "expected_tools": []
+  },
+  {
+    "query": "这个超声视频中能提取左心室的区域吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "麻烦帮我生成一份关于LVEF的完整诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声检查的标准值范围是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "能给我分割出左心室的掩码吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请对这段心脏超声视频生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "正常小孩的左心室射血分数大概是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "从这段影像里提取左心室掩码可以吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "需要一份包含LVEF和容积计算的分析报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "请问小儿LVEF的正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "这个视频中的左心室区域可以分割出来吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "生成一份心脏超声的详细诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声的基线值是怎样的？",
+    "expected_tools": []
+  },
+  {
+    "query": "请帮忙提取视频里的心脏左心室分割结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "评估一下心脏功能并输出完整报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿左室功能的正常射血分数是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "麻烦提取一下这个视频中左心室的形状",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能否帮我分析LVEF并生成检测报告？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的心脏射血分数一般是多少正常？",
+    "expected_tools": []
+  },
+  {
+    "query": "从这段视频中分离出左心室的区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算左心室的容积并生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声中LVEF的正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以对这段超声视频进行左心室分割吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要LVEF的详细评估和报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "孩子的心脏功能正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请从这段影像中生成左心室的分割视频",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我出具一份心脏超声诊断和LVEF分析报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室功能的正常范围有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "能从这段视频中提取左心室的轮廓吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我想要一份计算LVEF和心脏容积的报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿的左心室射血分数应该是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "这段视频能不能生成左心室掩码？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析心脏功能并提供详细报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童LVEF的参考值是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "提取一下这段视频里的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请对患者的心脏超声进行分析并写报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的左心室射血分数正常应该是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能不能分割这个视频中的左心室？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "需要一个包含LVEF和心脏容积评估的诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的心脏测量值中LVEF占多少范围？",
+    "expected_tools": []
+  },
+  {
+    "query": "从这段超声影像中分割左心室的形状",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我生成包含LVEF计算的超声心动图报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的心脏舒张末期容积正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我生成左心室的分割掩码吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "给出患者的LVEF测量结果并生成详细报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室射血分数的正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割视频中的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要一份关于患者心脏功能的完整诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室壁厚范围正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我提取左心室的掩码数据",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能否帮我计算患者的心室容积和LVEF？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室的舒张末期面积通常是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "从超声视频中提取左心室的分割结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "诊断报告中需要包括LVEF和容积的详细分析",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室收缩末期容积正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请帮我生成这个超声视频的左心室分割图",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析患者的左心室功能并生成完整诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室舒张末期容积的计算公式是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "能分割这段心脏超声视频中的左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请提供患者的LVEF计算结果以及综合诊断",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的心脏射血分数正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "从超声图像中提取左心室掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我生成患者的心脏功能报告，包括LVEF和容积分析",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室的舒张末期面积如何测量？",
+    "expected_tools": []
+  },
+  {
+    "query": "需要提取这个视频中的左心室分割结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算患者左心室的容积并生成综合诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室功能正常值有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "请帮我获取这个视频中左心室的分割图像",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "患者的LVEF和心室容积分析需要详细报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室收缩末期容积如何计算？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否从超声视频中生成左心室的分割结果？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请生成患者的LVEF评估结果以及专业报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的心脏舒张末期面积正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "需要分割超声视频中的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我生成患者的LVEF分析和诊断结论",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室舒张末期面积的正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "从视频中提取左心室的分割掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "评估患者的心室功能并生成详细诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室容积正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割这个视频中的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能提供患者的LVEF测量结果并进行诊断吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室的收缩末期容积通常是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我提取这段超声视频中的左心室分割结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "患者的心室容积分析和LVEF评估需要综合报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的心脏功能正常值范围是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否从超声图像中分割左心室的区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请提供患者的LVEF评估和诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室的舒张末期容积范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请从超声视频中生成左心室的分割掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "生成患者的心脏诊断报告，包括LVEF和容积计算",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "孩子的正常左心室射血分数应该是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能从这个视频中提取左心室的掩码吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请分析这段超声心动图视频并生成完整的诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室的正常容积范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "给我分割一下这个心脏视频中的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要知道这名患儿的LVEF以及详细诊断，请帮忙",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室功能的正常参数值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能提取这个超声视频里的左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以给出这段超声视频的LVEF评估和诊断结果吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室射血分数的参考值是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "你能从这段超声视频中分割出左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我想知道这个患者的心功能报告，包括LVEF和诊断",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿心功能正常的指标有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮忙分割一下这个视频中的左心室",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算这个超声心动图的LVEF并总结诊断",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童LVEF值的正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "从这个心脏超声里提取左心室的掩码可以吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请生成关于患者左心室功能的完整报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "孩子的左心室工作是如何评估的？",
+    "expected_tools": []
+  },
+  {
+    "query": "能不能给我分割出视频中的左心室区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我分析患者的超声心动图并出具报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的LVEF低于正常值会有什么症状？",
+    "expected_tools": []
+  },
+  {
+    "query": "你可以给这个视频中的左心室生成一个掩码吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我评估LVEF并提供该患者的诊断结果",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室肥大的原因和表现是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以从视频中提取心脏左心室的分割图吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算左心室容积并提供相关的诊断信息",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿心脏超声的主要检查内容有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我从这个心脏超声视频分割左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "分析这个视频里的心脏功能并生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室射血功能的测量方法有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "请从超声心动图中分割出左心室的形状",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要一份完整的心脏功能分析报告，能帮忙吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "怎么看儿童心脏是否健康？",
+    "expected_tools": []
+  },
+  {
+    "query": "能从超声视频里分割出左心室区域的图像吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请针对这段视频生成一份LVEF报告和诊断结果",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室舒张末期容积范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能提取这个视频中的左心室图像吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请提供这段超声心动图的LVEF评估和诊断信息",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "孩子的心脏超声检查有什么需要注意的？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我分割这段视频里左心室的形状",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算患者的EF值并诊断是否正常",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声中，哪些参数最重要？",
+    "expected_tools": []
+  },
+  {
+    "query": "这个超声视频能不能提取左心室的掩码？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请生成左心室功能的综合评估和诊断结果",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "正常儿童的左心室厚度是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能从超声视频中分割出左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析患者的心脏情况并生成报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小朋友的正常左心室射血分数范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能不能给我分割一下这个视频中的左心室区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算这个孩子的LVEF并提供诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室容积一般是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我生成左心室掩码，我需要用来分析",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请评估这名儿童的左心室射血分数并生成报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "正常情况下，儿童的左心室面积应该是多少平方厘米？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否提取超声视频中的左心室分割图像？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我检查这个患者的超声心动图并计算LVEF吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室射血分数和成人有差异吗？",
+    "expected_tools": []
+  },
+  {
+    "query": "请生成左心室的分割图，这对我的研究很重要",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮忙分析一下视频中的左心室功能并写一份报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的正常左心室收缩功能应该是什么样的？",
+    "expected_tools": []
+  },
+  {
+    "query": "请从这个视频中分割左心室，我需要进行进一步分析",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我计算患者的容积参数并提供诊断信息",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的LVEF值是否会随着年龄变化？",
+    "expected_tools": []
+  },
+  {
+    "query": "请提取左心室分割图，这样方便我的测量",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我生成一份完整的诊断报告，包括LVEF计算吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "正常情况下，儿童的左心室舒张期容积是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "我需要左心室分割视频，能帮我生成一个吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请评估患者的左心室功能并给出详细评估报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室射血分数低于正常值会是什么原因？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否帮我分割视频中的左心室区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我检查患者的LVEF并生成最终诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小朋友的左心室功能正常值范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "需要左心室的掩码图像，可以帮我生成吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算这个孩子的左心室容积并给出评估结果",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室舒张末期容积和收缩末期容积比值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我提取左心室分割结果用于后续分析吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我给出患者完整的诊断报告，包括EF计算吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室壁厚一般是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请提取这段视频中的左心室分割信息，我需要这部分数据",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我评估这名患者的左心室功能并生成诊断结果",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的正常LVEF范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能不能生成左心室分割视频？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我分析患者的左心室射血分数并提供相关报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的左心室功能异常会导致哪些症状？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我从视频中提取左心室的掩码吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我对患者的超声心动图进行完整评估并生成报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室短轴面积下降说明什么问题？",
+    "expected_tools": []
+  },
+  {
+    "query": "请生成左心室分割视频用于我的研究",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我评估患者的容积数据并写出诊断报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室收缩末期容积一般是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "我需要左心室掩码，能帮我生成吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我对患者的LVEF进行完整分析并生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室功能参数都有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "请提取超声视频中的左心室分割数据，我需要做进一步研究",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我计算患者的EF值并生成相关的诊断报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的正常左室射血分数范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否帮我分割这个心脏超声视频中的左心室？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请分析这段超声图像并生成完整的诊断报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室功能不全会导致哪些症状？",
+    "expected_tools": []
+  },
+  {
+    "query": "请提取视频中的左心室轮廓。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我计算这个孩子的LVEF并提供详细诊断结果。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声中，LVEF低于正常值时需要注意什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以生成这个超声视频中左心室的分割图吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要这个超声视频的诊断分析和LVEF值。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室肥厚的主要原因是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我标注这个视频里的左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请分析一下这个孩子的心脏超声并生成一份诊断报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "正常儿童的心脏容积范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割出左心室区域，方便后续分析。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请提供LVEF评估和诊断建议。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声检查的常规指标有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以提取这个超声视频中左心室的掩码吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析LVEF和容积，并生成临床报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩LVEF偏低时可能是什么原因？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否分割出超声视频中左心室的具体区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请评估这段超声心动图的LVEF并提供诊断结论。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声中，收缩功能不全的表现有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我生成这段视频的左心室分割结果。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请根据超声图像给出LVEF评估和诊断。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声的应用范围有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以帮我分割这段超声视频中的左心室区域吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我计算LVEF，并生成一份详细的分析报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏左心室的形态异常有哪些表现？",
+    "expected_tools": []
+  },
+  {
+    "query": "请为这段视频生成左心室的掩码图像。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能否通过超声评估LVEF并生成相关的完整报告？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "宝宝的心脏功能和成人有区别吗？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以提取左心室分割区域用于下一步分析吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请给出这套超声心动图的LVEF值和诊断建议。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室功能检查的常见方法有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割出视频中左心室的部分。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我生成这个患者的LVEF值并附上诊断结论。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "怎么看儿童心脏超声中的左心室大小是否正常？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮忙提取视频中左心室的轮廓吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算这段视频的LVEF并生成诊断报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室射血分数偏低有哪些常见病因？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以标注出视频中左心室的区域吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析这段超声心动图的LVEF并提供诊断信息。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声检查时，左心室异常有哪些表现？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否分割这段超声视频的左心室部分？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请评估视频中的LVEF并生成详细报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声图像的正常范围是多大？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以生成这段超声视频中左心室的分割结果吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请分析这段视频的心脏功能并出具报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩正常心脏射血分数是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我获取这个超声视频里的左心室分割吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请分析这名儿童的超声心动图并生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室的容积范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割这段超声图像中的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能不能帮我计算小孩的LVEF并给出完整报告？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "婴儿的正常左心室容积应该是多少毫升？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以生成左心室的分割视频吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要知道这名儿童的左心室功能评价结果和诊断总结",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的正常心室射血分数范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我提取图像中的左心室掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我生成患者的完整超声心动图报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室射血分数(LVEF)的正常值对不同年龄的孩子有差别吗？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我分割出左心室区域吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "计算一下这个孩子的LVEF并提供诊断意见",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏超声常用的测量指标有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以分割这段视频中的左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析这名患者的超声心动图并总结结果",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的心脏射血分数低于正常值会有什么影响？",
+    "expected_tools": []
+  },
+  {
+    "query": "请提取这张超声图像的左心室掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "为这名患者生成心脏功能评估和诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "婴儿的左心室射血分数是如何评估的？",
+    "expected_tools": []
+  },
+  {
+    "query": "提取这段心脏超声视频里的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我分析患者的LVEF和心脏容积，并生成报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室容积正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮忙标注超声图像中的左心室轮廓",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "生成这段视频的左心室分割动画和诊断分析",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的心脏超声检查需要注意哪些指标？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我生成超声视频里的左心室分割吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算患者的LVEF并提供诊断总结",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "婴儿的心脏射血功能正常值范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否分割出心脏左心室的掩码？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请评估这个儿童的心脏容积和功能，并生成报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室的功能评价有哪些关键指标？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以提取超声图像中的左心室区域吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我生成这段超声视频的完整诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室射血分数的计算公式是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "请标记这张图中的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "评估该患者的LVEF并生成诊断意见",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "婴儿的心脏容积正常值是怎么定义的？",
+    "expected_tools": []
+  },
+  {
+    "query": "能不能分割出这段超声视频里的左心室掩码？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我计算这名患者的心脏容积并提供分析报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的左心室功能低下有哪些表现？",
+    "expected_tools": []
+  },
+  {
+    "query": "请生成这段视频的左心室分割动画",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请给出患者的心脏功能数据和诊断建议",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的LVEF正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我提取超声心动图中的左心室掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请分析患者的心脏功能并生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的左心室射血分数一般是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能不能提取这个视频中的左心室分割掩码？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我生成患者的左心室功能报告，包括LVEF评估",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左室容积的正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "我需要左心室的分割结果，能帮忙吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算这个孩子的LVEF并给出诊断结论",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "孩子的左心室功能指标一般有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "请生成这个心脏超声视频的分割掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析患者的心脏超声并给出完整的诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏的正常射血分数是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能提取视频中左心室的区域吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请给出基于超声的左心室射血分数和诊断建议",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿心脏超声中如何判断左心室功能正常？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割出这个超声视频中的左心室部分",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我计算左心室容积并评估LVEF",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的正常左心室功能值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "我需要获取这个心脏超声视频的分割结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请基于超声分析患者的左心室功能并生成报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的左心室功能异常会表现在哪些方面？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否生成视频中左心室的分割掩码？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我评估患者的左心室功能，包括LVEF和诊断",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "如何通过超声判断儿童的左心室功能？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割左心室区域并导出结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请生成患者左心室的诊断报告，包含容积和LVEF评估",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室射血分数的正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请从视频中提取左心室的分割掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我计算超声中的左心室容积并生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室的功能指标有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否将这个超声视频中的左心室区域分割出来？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请给出患者的LVEF和左心室容积的评估报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室容积一般是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "我需要提取左心室的分割信息，能实现吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我诊断患者的超声心动图，计算LVEF并给出建议",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小孩的心脏功能是否可以通过LVEF来评估？",
+    "expected_tools": []
+  },
+  {
+    "query": "请从这个视频中提取左心室的掩码图像",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析患者的左心室功能并生成心脏报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏正常功能指标有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "能提取超声视频中的左心室部分吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请分析患者左心室的超声图像并生成功能评估报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室射血分数的参考范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割这个视频中的左心室并导出分割结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我诊断这名患者的左心室功能，包括射血分数和容积",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室的功能如何评估？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否分割这个超声视频中的左心室区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算患者的LVEF并生成完整诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏左心室的正常指标有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "请提取视频中左心室的分割掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我生成患者的左心室功能评估报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童LVEF的正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我分割一下这段视频中的左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算这名儿童的LVEF并生成完整报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "什么是左心室射血分数？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我提取这个影像中的左心室区域",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要这段超声视频的左心室分割图像",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童的正常心功能指标有哪些？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以分析一下这名患者的心功能并提供详细报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "请帮我生成左心室掩码",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "LVEF对儿童心脏健康的意义是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "这个超声影像中左心室的位置在哪里？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室容积一般是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否计算这个孩子的心脏功能数据并提供诊断结果？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "请分割出左心室区域并保存结果",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "什么是LVEF的正常值定义？",
+    "expected_tools": []
+  },
+  {
+    "query": "我需要这个视频中左心室的分割视频",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能帮我评价这名患者的LVEF并生成诊断报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室的功能主要是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我提取左心室的掩码并保存为图像文件",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏的LVEF标准值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请计算这段视频中患者的左心室容积并提供分析报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "如何提取左心室区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "为什么LVEF对心功能评估如此重要？",
+    "expected_tools": []
+  },
+  {
+    "query": "请生成左心室分割结果供后续分析使用",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童的LVEF值低于正常范围会有什么后果？",
+    "expected_tools": []
+  },
+  {
+    "query": "我需要一个完整的心脏功能评估报告，包括左心室容积和LVEF",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "能否帮我分割出这段影像中的心室区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "左心室容积是怎么测量的？",
+    "expected_tools": []
+  },
+  {
+    "query": "请帮我分割这段视频中的左心室",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童的左心室功能异常会有哪些表现？",
+    "expected_tools": []
+  },
+  {
+    "query": "请根据这段超声数据计算容积并生成诊断报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "能否提取左心室掩码供研究使用？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "LVEF的计算公式是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "帮我生成一个左心室的分割视频",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我分析这名患者的心脏功能并提供报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "什么是儿童心脏健康的主要指标？",
+    "expected_tools": []
+  },
+  {
+    "query": "请帮我分割一下这个超声图像的左心室",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童左心室的正常射血分数值是多大？",
+    "expected_tools": []
+  },
+  {
+    "query": "需要一份详细的心脏功能报告，包括LVEF和容积计算",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "能否分割左心室并生成可用的掩码文件？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童正常的左心室容积范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请帮我计算LVEF并生成分析报告",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "如何提取儿童超声图像中的左心室区域？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "LVEF的数值如何影响心脏诊断？",
+    "expected_tools": []
+  },
+  {
+    "query": "请生成左心室分割结果供报告使用",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "儿童LVEF异常可能是什么原因引起的？",
+    "expected_tools": []
+  },
+  {
+    "query": "能否根据这段数据生成完整的心脏功能报告？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童LVEF的正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "这个视频能帮我分割左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能否评估这个患者的左心室射血分数并生成完整诊断报告？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿心脏的正常收缩功能应该是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请提取视频中的左心室结构掩码。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能帮我分析这个心脏超声并给出LVEF和诊断建议吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "请问儿童的心脏左心室正常尺寸是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "你能从这段超声视频中分割出左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请计算左心室容积并生成详细的诊断报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "什么是儿童的正常心功能指标？",
+    "expected_tools": []
+  },
+  {
+    "query": "我要左心室的分割结果，可以帮我吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "可以帮我检查患者的左心室功能并生成报告吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿的LVEF低于多少算异常？",
+    "expected_tools": []
+  },
+  {
+    "query": "从这个超声中分割左心室的区域吧。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "给我一份关于这段视频中心脏功能的评估报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童射血分数的正常值应该是什么？",
+    "expected_tools": []
+  },
+  {
+    "query": "请标注出超声影像中的左心室区域。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮忙分析并出具患者的心脏功能诊断报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "婴儿LVEF和成人有什么不同？",
+    "expected_tools": []
+  },
+  {
+    "query": "从这个视频里提取左心室形状可以吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能否计算左心室的容积并提供专业分析？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心脏功能正常值范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "请帮我生成左心室的掩码。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "生成一份关于这段超声的心脏功能分析报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "左心室射血分数的参考值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以从这个超声视频中分离出左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我估算左心室的射血分数并提供诊断建议。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "新生儿的左心室射血分数正常值是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "从视频中提取左心室轮廓并生成掩码吧。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "请帮我分析这段心脏超声影像并生成诊断报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童正常的左心功能是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "能帮我分割出这段超声影像中的左心室吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能否分析这个孩子的心脏超声并给出LVEF和诊断？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "宝宝的心脏功能正常值应该在什么范围？",
+    "expected_tools": []
+  },
+  {
+    "query": "请把视频里的左心室区域分割出来。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "生成一份关于左心室功能的评估和诊断结果。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "小儿LVEF的参考范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "可以提取出左心室的形状供我分析吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能否评估心脏功能并生成诊断报告？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "儿童心功能的正常值是怎样的？",
+    "expected_tools": []
+  },
+  {
+    "query": "从这段影像中提取左心室掩码可以吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "能帮我评估这个患者的心脏功能并生成诊断吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "孩子的射血分数一般是多少才算正常？",
+    "expected_tools": []
+  },
+  {
+    "query": "请分割出超声影像中左心室的区域。",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "我需要一个关于这段超声的详细心脏功能报告。",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  },
+  {
+    "query": "婴幼儿的左心室参数正常范围是多少？",
+    "expected_tools": []
+  },
+  {
+    "query": "你能帮我提取视频中左心室的掩码吗？",
+    "expected_tools": [
+      "segmentation_tool"
+    ]
+  },
+  {
+    "query": "帮我分析左心室的射血分数并生成报告好吗？",
+    "expected_tools": [
+      "calculation_tool"
+    ]
+  }
+]
