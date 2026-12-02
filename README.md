@@ -16,7 +16,7 @@
 
 ## 📰 News
 * **[2026-12-01]**: 🎇 Our paper is accepted by AAAI-2027!
-* **[2026-12-01]**: 🚀 Pretrained weight for EchoPed-SAM3 is released! Please visit .
+* **[2026-12-01]**: 🚀 Pretrained weight for EchoPed-SAM3 is released! Please visit https://huggingface.co/zhuqh19/EchoPed-SAM3.
 
 ## 🚀 Modules
 
